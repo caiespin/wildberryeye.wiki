@@ -32,11 +32,11 @@ Tools Needed
 
 ### Step 1 - Attach all M2 heat thread inserts
 
-    a. Heat up the soldering iron. Low temperature is all that's needed to soften the surrounding PLA.
+   a. Heat up the soldering iron. Low temperature is all that's needed to soften the surrounding PLA.
 
-    b. Place a M2 heat thread insert into one of the corner sockets on the camera middle casing
+   b. Place a M2 heat thread insert into one of the corner sockets on the camera middle casing
 
-    c. Insert the heated tip of the soldering iron into the middle of the heat thread insert and press down slowly until the top of the insert is flush with the 3D print
+   c. Insert the heated tip of the soldering iron into the middle of the heat thread insert and press down slowly until the top of the insert is flush with the 3D print
 
     d. Repeat process for all 8 (4 on each side) of the corner socket on the camera middle casing
 
