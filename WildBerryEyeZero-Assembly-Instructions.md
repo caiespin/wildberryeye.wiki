@@ -1,6 +1,3 @@
-
-# WildBerryEye Zero Assembly Instructions
-
 ## Required Materials
 
 Electronics
@@ -67,17 +64,25 @@ Step 5 - Insert the Raspberry Pi Zero on the other side
 
     c. Ensure the port holes line up with the correct sockets in the casing
 
-Step 6 - Secure electronics in place with screws
+Step 6 - Secure electronics in place with the M2.5 nylon screws
 
+    a. The screws should be inserted on the PiSugar side and secured with a nut on the Raspberry Pi side
 
+    b. Attach the first screw/nut to hold the electronics together, making sure they don't fall apart
+
+    c. Attach the rest of the screws/nuts
 
 Step 7 - Secure the loose PiSugar battery against the PCB using the magnet attached to each
 
+    a. Ensure the battery is somewhat centered in the middle of the casing and flush with the upper edge
 
+    b. Ensure the wires connected to the battery aren't sticking out
 
 Step 8 - Attach the camera lower closure to the middle casing
 
+    a. Fit the lower closure in place by hand, ensuring there is no gap between the closure and the middle casing
 
+    b. Attach the closure using four 8mm long M2 socket head screws
 
 Step 9 - Attach the Raspberry Pi Camera V2.1 to the upper closure
 
@@ -87,5 +92,8 @@ Step 9 - Attach the Raspberry Pi Camera V2.1 to the upper closure
 
 Step 10 - Attach the camera upper closure to the middle casing
 
+    a. Fit the upper closure in place by hand, ensuring there is no gap between the closure and the middle casing
+
+    b. Attach the closure using four 8mm long M2 socket head screws
 
 Step 11 - Insert Micro SD card into the Micro SD slot in the camera casing
