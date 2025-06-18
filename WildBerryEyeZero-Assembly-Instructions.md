@@ -28,7 +28,7 @@ Tools Needed
 
 ## Assembly Steps
 
-Step 1 - Attach all M2 heat thread inserts
+### Step 1 - Attach all M2 heat thread inserts
 
     a. Heat up the soldering iron. Low temperature is all that's needed to soften the surrounding PLA.
 
@@ -38,13 +38,13 @@ Step 1 - Attach all M2 heat thread inserts
 
     d. Repeat process for all 8 (4 on each side) of the corner socket on the camera middle casing
 
-Step 2 - Attach the 1/4"-20 heat thread insert to the Middle Casing
+### Step 2 - Attach the 1/4"-20 heat thread insert to the Middle Casing
 
     a. Repeat the same process as the M2 heat thread inserts
 
     b. Press slowly until the top of the insert is flush with the outer casing
 
-Step 3 - Insert the camera ON button in the casing socket
+### Step 3 - Insert the camera ON button in the casing socket
 
     a. First test if the button easily sides into the socket
 
