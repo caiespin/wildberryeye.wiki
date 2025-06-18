@@ -1,6 +1,6 @@
 ## Required Materials
 
-<img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/Wiki_Instr_img1.jpg" width = "700" align = "right">
+<img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/Wiki_Instr_img1.jpg" width = "500" align = "right">
 
 Electronics
 * 3.7 V PiSugar Li-ion battery
