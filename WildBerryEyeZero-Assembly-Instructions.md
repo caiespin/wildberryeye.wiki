@@ -84,7 +84,7 @@
 * Attach the rest of the screws/nuts
 
 
-### Step 7 - Secure the loose PiSugar battery against the PCB using the magnet attached to each
+### Step 7 - Secure the loose PiSugar battery against the PCB
 
 <p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/Wiki_Instr_img9.jpg"width = "300" height = "200"> </p>
 
