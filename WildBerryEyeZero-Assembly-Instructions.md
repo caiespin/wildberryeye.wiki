@@ -22,10 +22,10 @@
 * [1/4”-20 heat thread insert](https://a.co/d/8aGgVlk) x1
 * [M2 heat thread insert](https://a.co/d/eq7YMbq) x8
 
-### Suggested Tools
+### Tools
+* Soldering Iron
 * Small Philips head screwdriver
 * Hex Keys / hex head screwdrivers
-* Soldering Iron
 * Needle Nose Pliers
 * X-Acto Knife
 
