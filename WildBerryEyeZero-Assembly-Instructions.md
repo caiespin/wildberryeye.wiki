@@ -50,7 +50,7 @@
 
 ### Step 3 - Insert the camera ON button in the casing socket
 
-
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/Wiki_Instr_img15.jpg" width = "300" height = "200"> </p>
 
 * First test if the button easily sides into the socket
 * If not, use an X-Acto knife to slightly shave away at the inner diameter of the socket until the button slides in easily
