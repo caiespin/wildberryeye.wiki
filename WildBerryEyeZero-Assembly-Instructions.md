@@ -8,11 +8,13 @@
 * Raspberry Pi Camera V2.1
 * Arducam UC-665 Ribbon Cable
 
-### Hardware
+### 3D Prints
 * Camera Lower Closure
 * Camera Middle Casing
 * Camera Upper Closure
 * Camera ON button
+
+### Hardware
 * M2 8mm long socket head screws x8
 * M2 3mm long socket head screws x4
 * M2.5 6mm long Nylon Philips head screws x4
