@@ -3,10 +3,10 @@
 <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/Wiki_Instr_img1.jpg" width = "500" align = "right">
 
 ### Electronics
-* 3.7 V PiSugar Li-ion battery
-* Raspberry Pi Zero
-* Raspberry Pi Camera V2.1
-* Arducam UC-665 Ribbon Cable
+* [3.7 V PiSugar Li-ion battery](https://a.co/d/3JtNlbF)
+* [Raspberry Pi Zero](https://a.co/d/04ZgrzB)
+* [Raspberry Pi AI Camera](https://a.co/d/4W51YOB)
+* [Arducam UC-665 Ribbon Cable](https://a.co/d/4kq3QjX)
 
 ### 3D Prints
 * Camera Lower Closure
@@ -15,14 +15,14 @@
 * Camera ON button
 
 ### Hardware
-* M2 8mm long socket head screws x8
-* M2 3mm long socket head screws x4
-* M2.5 6mm long Nylon Philips head screws x4
-* M2.5 Nuts x4
-* 1/4”-20 heat thread insert x1
-* M2 heat thread insert x8
+* [M2 8mm long socket head screws](https://a.co/d/eCFAaLe) x8
+* [M2 3mm long socket head screws](https://a.co/d/7Da6nZk) x4
+* [M2.5 6mm long Nylon Philips head screws](https://a.co/d/3b5x6bP) x4
+* [M2.5 Nuts](https://a.co/d/fSuqyvu) x4
+* [1/4”-20 heat thread insert](https://a.co/d/8aGgVlk) x1
+* [M2 heat thread insert](https://a.co/d/eq7YMbq) x8
 
-### Tools Needed
+### Suggested Tools
 * Small Philips head screwdriver
 * Hex Keys / hex head screwdrivers
 * Soldering Iron
