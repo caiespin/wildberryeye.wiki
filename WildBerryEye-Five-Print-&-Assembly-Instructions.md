@@ -81,26 +81,106 @@ Printer Settings
 
 ## Assembly Steps
 
-### Step 1 - 
+### Step 1 - Attach all heat thread inserts
+
+[img]
+
+* Insert the M2 heat thread inserts into the pcb holes in the lower enclosure and electronics spacer insert
+* Insert the 1/4-20 heat thread insert into the mount hole on the bottom of the lower enclosure
+* Low temperature for the soldering iron is all that is needed to soften the surrounding PLA
+* Insert the heated tip of the soldering iron into the middle of the heat thread insert and press down slowly until the top of the insert is flush with the 3D print
+
+
+### Step 2 - Insert the button into the button socket in the lower enclosure
+
+[img]
+
+* First test if the button easily sides into the socket
+* If not, use an X-Acto knife to slightly shave away at the inner diameter of the socket until the button slides in easily
+
+
+### Step 3 - Insert MicroSD card into the Pi 5
 
 [img]
 
 
-### Step 2 - 
+### Step 4 - Insert the UPS and Raspberry Pi 5 in the lower enclosure
+
+[img]
+
+* Before inserting electronics, load up the UPS with both 18650 batteries and press the UPS on button to check continuity
+* Place the UPS in the lower enclosure and then the Raspberry Pi 5, ensuring the mounting holes for each line up with the heat inserts
+
+
+### Step 5 - Secure Pi 5 and UPS in place with the 4 _mm long M2 screws
+
+[img]
+
+* As you screw the electronics in place, monitor the alignment of the RP5 and UPS ports on the side of the enclosure
+* If ports are misaligned with the holes, slightly adjust the positioning of the electronics accordingly
+* Having a cable plugged through the enclosure into one or more of the ports during assembly can help with alignment
+
+
+### Step 6 - Attach AI kit and HQ camera ribbon cable to th Pi 5
+
+[img]
+
+* Place the 
+
+
+### Step 7 - Attach the 16mm stacking header supplied in the AI Kit to the Pi 5
 
 [img]
 
 
-### Step 3 - 
+### Step 8 - Insert the electronics spacer insert into the lower enclosure
 
 [img]
 
 
-### Step 4 - 
+### Step 9 - Screw the AI Kit into the spacer insert
 
 [img]
 
 
-### Step 5 - 
+### Step 10 - Fit the latch gasket and camera gasket into the top enclosure
 
 [img]
+
+
+### Step 11 - Insert the HQ camera into the camera hole in the top enclosure & secure in place
+
+[img]
+
+* Remove the __ from the HQ camera if still attached
+* Remove the two M2 screws at the bottom of the HQ camera to separate the PCB and the lens
+* Firmly press the lens into the top enclosure camera hole until it is flush with the bottom side of the gasket
+* Re-attach the PCB to the lens with the M2 screws
+* Ensure that the ribbon cable port on the PCB is facing the square divot in the top enclosure (or else your video will be upside down!)
+
+
+### Step 12 - Assemble the hinge
+
+[img]
+
+* 
+
+
+### Step 13 - Assemble the snap latch
+
+[img]
+
+* 
+
+
+### Step 14 - Attach the CSI ribbon cable to the HQ camera
+
+[img]
+
+
+### Step 15 - Snap the enclosure shut and use as intended!
+
+[img]
+
+* Snap latch design allows for easy access to the electronics enclosed within
+* Port plug can be used to prevent water or other moisture from entering the enclosure through those holes
