@@ -18,21 +18,24 @@
 
 ## Print Settings
 
+<img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/print_img1.png" width = "350" align = "right">
+
 ### PLA Components
 * Infill: 15%
 * Perimeters/Walls: 3
-* Supports: organic/tree, on build plate only
-
+* Supports: yes, organic/tree, on build plate only
 
 ### 95A TPU Components
 TPU is tricky to print with due to its softness, these conditions resulted in successful prints during testing:
 * Dry filament at 40 - 65 degrees for a few hours before printing
 
+<img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/print_img2.png" width = "350" align = "right">
+
 Slicer Settings
 * Max Print Speed: 150 mm/s
 * Max Volumetric Speed: 2mm^3/2
 * Infill: 10%
-* Organic/tree supports on build Plate only - applicable only to camera gasket
+* Supports: yes, organic/tree, everywhere
 
 Printer Settings
 * Nozzle Temp: + 10 degrees from recommended (example: 238 degrees -> 248 degrees)
