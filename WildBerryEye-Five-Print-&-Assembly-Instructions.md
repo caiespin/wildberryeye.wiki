@@ -99,12 +99,17 @@ Printer Settings
 * If not, use an X-Acto knife to slightly shave away at the inner diameter of the socket until the button slides in easily
 
 
-### Step 3 - Insert MicroSD card into the Pi 5
+### Step 3 - Attach the 16mm stacking header supplied in the AI Kit to the Pi 5
 
 [img]
 
 
-### Step 4 - Insert the UPS and Raspberry Pi 5 in the lower enclosure
+### Step 4 - Insert MicroSD card into the Pi 5
+
+[img]
+
+
+### Step 5 - Insert the UPS and Raspberry Pi 5 in the lower enclosure
 
 [img]
 
@@ -112,7 +117,7 @@ Printer Settings
 * Place the UPS in the lower enclosure and then the Raspberry Pi 5, ensuring the mounting holes for each line up with the heat inserts
 
 
-### Step 5 - Secure Pi 5 and UPS in place with the 4 _mm long M2 screws
+### Step 6 - Secure Pi 5 and UPS in place with the 4 _mm long M2 screws
 
 [img]
 
@@ -121,16 +126,11 @@ Printer Settings
 * Having a cable plugged through the enclosure into one or more of the ports during assembly can help with alignment
 
 
-### Step 6 - Attach AI kit and HQ camera ribbon cable to th Pi 5
+### Step 7 - Attach AI kit and HQ camera ribbon cable to th Pi 5
 
 [img]
 
 * Place the 
-
-
-### Step 7 - Attach the 16mm stacking header supplied in the AI Kit to the Pi 5
-
-[img]
 
 
 ### Step 8 - Insert the electronics spacer insert into the lower enclosure
@@ -178,7 +178,13 @@ Printer Settings
 [img]
 
 
-### Step 15 - Snap the enclosure shut and use as intended!
+
+### Step 15 - Attach the lens to the HQ camera base
+
+[img]
+
+
+### Step 16 - Snap the enclosure shut and use as intended!
 
 [img]
 
