@@ -26,7 +26,7 @@
 * Supports: yes, organic/tree, on build plate only
 
 ### 95A TPU Components
-TPU is tricky to print with due to its softness, these conditions resulted in successful prints during testing:
+TPU is tricky to print with due to its softness, the following conditions resulted in successful prints during testing:
 * Dry filament at 40 - 65 degrees for a few hours before printing
 
 <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/print_img2.png" width = "350" align = "right">
