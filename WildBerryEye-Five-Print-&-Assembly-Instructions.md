@@ -42,7 +42,7 @@ Printer Settings
 
 ## Required Materials
 
-[image of all required materials spread out]
+<img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img1.png" width = "500" align = "right">
 
 ### Electronics
 * [Raspberry Pi 5](https://a.co/d/7tA82tH)
@@ -83,7 +83,7 @@ Printer Settings
 
 ### Step 1 - Attach all heat thread inserts
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img2.png" width = "300" height = "200"> </p>
 
 * Insert the M2 heat thread inserts into the pcb holes in the lower enclosure and electronics spacer insert
 * Insert the 1/4-20 heat thread insert into the mount hole on the bottom of the lower enclosure
@@ -93,7 +93,7 @@ Printer Settings
 
 ### Step 2 - Insert the button into the button socket in the lower enclosure
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img3.png" width = "300" height = "200"> </p>
 
 * First test if the button easily sides into the socket
 * If not, use an X-Acto knife to slightly shave away at the inner diameter of the socket until the button slides in easily
@@ -101,25 +101,25 @@ Printer Settings
 
 ### Step 3 - Attach the 16mm stacking header supplied in the AI Kit to the Pi 5
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img4.png" width = "300" height = "200"> </p>
 
 
 ### Step 4 - Insert MicroSD card into the Pi 5
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img5.png" width = "300" height = "200"> </p>
 
 
 ### Step 5 - Insert the UPS and Raspberry Pi 5 in the lower enclosure
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img6.png" width = "300" height = "200"> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img7.png" width = "300" height = "200"> </p>
 
 * Before inserting electronics, load up the UPS with both 18650 batteries and press the UPS on button to check continuity
 * Place the UPS in the lower enclosure and then the Raspberry Pi 5, ensuring the mounting holes for each line up with the heat inserts
 
 
-### Step 6 - Secure Pi 5 and UPS in place with the 4 _mm long M2 screws
+### Step 6 - Secure Pi 5 and UPS in place with the four 12mm long M2 screws
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img8.png" width = "300" height = "200"> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img9.png" width = "300" height = "200"> </p>
 
 * As you screw the electronics in place, monitor the alignment of the RP5 and UPS ports on the side of the enclosure
 * If ports are misaligned with the holes, slightly adjust the positioning of the electronics accordingly
@@ -128,29 +128,29 @@ Printer Settings
 
 ### Step 7 - Attach AI kit and HQ camera ribbon cable to th Pi 5
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img10.png" width = "300" height = "200"> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img11.png" width = "300" height = "200"> </p>
 
 * Place the 
 
 
 ### Step 8 - Insert the electronics spacer insert into the lower enclosure
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img12.png" width = "300" height = "200"> </p>
 
 
-### Step 9 - Screw the AI Kit into the spacer insert
+### Step 9 - Screw the AI Kit into the spacer insert using the four 6mm long M2 screws
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img13.png" width = "300" height = "200"> </p>
 
 
 ### Step 10 - Fit the latch gasket and camera gasket into the top enclosure
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img14.png" width = "300" height = "200"> </p>
 
 
 ### Step 11 - Insert the HQ camera into the camera hole in the top enclosure & secure in place
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img15.png" width = "300" height = "200"> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img16.png" width = "300" height = "200"> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img17.png" width = "300" height = "200"> </p>
 
 * Remove the __ from the HQ camera if still attached
 * Remove the two M2 screws at the bottom of the HQ camera to separate the PCB and the lens
@@ -161,32 +161,31 @@ Printer Settings
 
 ### Step 12 - Assemble the hinge
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img18.png" width = "300" height = "200"> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img19.png" width = "300" height = "200"> </p>
 
 * 
 
 
 ### Step 13 - Assemble the snap latch
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img20.png" width = "300" height = "200"> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img21.png" width = "300" height = "200"> </p>
 
 * 
 
 
 ### Step 14 - Attach the CSI ribbon cable to the HQ camera
 
-[img]
-
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img22.png" width = "300" height = "200"> </p>
 
 
 ### Step 15 - Attach the lens to the HQ camera base
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img23.png" width = "300" height = "200"> </p>
 
 
 ### Step 16 - Snap the enclosure shut and use as intended!
 
-[img]
+<p> <img src="https://github.com/caiespin/wildberryeye/blob/main/docs/images/WildBerryEye5Instr/img24.png" width = "300" height = "200"> </p>
 
 * Snap latch design allows for easy access to the electronics enclosed within
-* Port plug can be used to prevent water or other moisture from entering the enclosure through those holes
+* Port plug can be used to prevent water or other moisture from entering the enclosure through port holes
