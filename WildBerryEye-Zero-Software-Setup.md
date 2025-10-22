@@ -39,6 +39,7 @@
 2. Continue with yes until prompted for the password. Use the password you set in step 1.4
 
 3. Now you are connected and should see a screen like this!
+<img width="720" height="179" alt="Screenshot 2025-10-22 at 12 16 17 PM" src="https://github.com/user-attachments/assets/665406db-1925-4479-83de-8e3d9f4121a0" />
 
 
 ### Step 4 - Cloning this repo onto the pi
