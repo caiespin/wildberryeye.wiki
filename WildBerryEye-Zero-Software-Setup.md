@@ -76,6 +76,7 @@ cd ~
 Now we’ll download the actual WildBerryEye software that runs the web interface and handles image capture.
 ```bash
 cd ~
+git config http.postBuffer 524288000
 git clone https://github.com/caiespin/wildberryeye.git
 cd wildberryeye
 ```
